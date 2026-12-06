@@ -3,9 +3,10 @@
 A Uber-like ride-sharing system built in Java for CSC 212 (Data Structures) at King Saud University.
 Team project by four students.
 
-## Phase 2: BST Implementation
+## Phases
 
-The system stores riders, drivers, and rides using Binary Search Trees (BST) as indexes.
+- Phase 1: implemented using Linked Lists
+- Phase 2: implemented using Binary Search Trees (BST) as indexes
 
 ## My Part (Part 4: Rides and Menu)
 
@@ -22,4 +23,4 @@ Author: Nawaf Alotaibi
 
 ## Tech
 
-Java, Data Structures (BST)
+Java, Data Structures (Linked List, BST)
